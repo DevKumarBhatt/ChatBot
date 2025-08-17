@@ -20,5 +20,6 @@ def simple_chatbot():
         else:
             print("Chatbot: I'm not sure how to respond to that. Try asking something else.") 
 
-# Run the chatbot
+# Run the chatbot 
+# i made a function of the chatbot for my ease 
 simple_chatbot() 
